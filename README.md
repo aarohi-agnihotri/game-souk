@@ -1,8 +1,33 @@
-# React + Vite
+# 🎮 Game-Souk
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-fledged e-commerce platform for gaming products — built with React, 
+Firebase, Redux Toolkit, Tailwind CSS, and Razorpay payment integration.
 
-Currently, two official plugins are available:
+🔗 Live Demo: 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+## ✨ Features
+
+- 🔐 User Authentication (Firebase Auth)
+- 🛒 Cart Management
+- 📦 Order Placement
+- 💳 Payment Integration (Razorpay)
+- 🛠️ Admin Panel
+- 📱 Fully Responsive UI
+
+---
+
+## 🛠️ Tech Stack
+
+| Frontend | Backend/DB | Payment | Deployment |
+|----------|------------|---------|------------|
+| React JS | Firebase | Razorpay | Vercel |
+| Redux Toolkit | Firestore | | |
+| Tailwind CSS | Firebase Auth | | |
+
+---
+
+## 👩‍💻 Developer
+
+Made with ❤️ by [Aarohi Agnihotri](https://github.com/aarohi-agnihotri)
