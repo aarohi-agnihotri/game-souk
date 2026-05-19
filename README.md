@@ -3,7 +3,7 @@
 A full-fledged e-commerce platform for gaming products — built with React, 
 Firebase, Redux Toolkit, Tailwind CSS, and Razorpay payment integration.
 
-🔗 Live Demo: 
+🔗 Live Demo: https://game-souk.vercel.app/
 
 ---
 
